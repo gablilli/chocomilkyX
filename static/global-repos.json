@@ -33,6 +33,7 @@
     { "url": "https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json", "category": "tweaked" },
     { "url": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json", "category": "tweaked" },
     { "url": "https://raw.githubusercontent.com/Gliddd4/gliddd4-repo/refs/heads/main/app.json", "category": "tweaked" },
-    { "url": "https://therealfoxster.github.io/altsource/apps.json", "category": "tweaked" }
+    { "url": "https://therealfoxster.github.io/altsource/apps.json", "category": "tweaked" },
+    { "url": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json", "category": "developer" }
   ]
 }
